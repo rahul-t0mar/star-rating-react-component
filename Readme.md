@@ -3,6 +3,9 @@
 A simple and customizable React star rating component.  
 You can use it for rating movies, products, reviews, or anything that needs a star rating UI.
 
+## Link of the page
+https://www.npmjs.com/package/awesome-star-rating
+
 ## Installation
 
 Install using npm:
